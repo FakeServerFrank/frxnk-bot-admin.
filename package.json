@@ -1,0 +1,9 @@
+{
+  "name": "frxnk-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "firebase-admin": "^12.0.0"
+  }
+}
